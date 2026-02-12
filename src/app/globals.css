@@ -38,6 +38,12 @@ body {
   -moz-osx-font-smoothing: grayscale;
 }
 
+/* Bionic Reading */
+.bionic-bold {
+  font-weight: 700;
+  color: #ffffff;
+}
+
 /* Markdown Prose Styles */
 
 .prose h1,

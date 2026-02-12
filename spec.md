@@ -48,6 +48,15 @@ A static web app for reading Markdown files with a dark, VS Code-style theme and
 - Images (responsive, max-width 100%)
 - Checkbox lists
 
+### Bionic Reading
+
+- **Always on** — no toggle, this is the default and only rendering mode
+- **50% bold ratio** — the first half of each word (rounded up) is bolded
+- **Bold + brighter** — bolded portion is `font-weight: 700` and brighter white (`#ffffff`) for maximum contrast against the normal text color (`#d4d4d4`)
+- **Applies everywhere** — paragraphs, headings, list items, blockquotes, table cells
+- **Skips code** — inline `code` and `pre` code blocks are never bionic-processed (code must be read character-by-character)
+- Words of 1 character are not bolded (no visual benefit)
+
 ### File Loading
 
 - **Default file**: Fetches `default.md` on page load (ships with the pre-loaded content)
